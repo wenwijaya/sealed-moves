@@ -2,7 +2,7 @@
 
 Form: https://forms.zama.org/zama-developer-program-mainnet-season-5-confidential-gaming
 Deadline: **Tue 15 Dec 2026, 18:59 WIB** (14 Dec 23:59 AOE).
-Copy-paste each field. Replace `[VIDEO_LINK]`, `[X_THREAD_LINK]`, `[CONTRACT]` after those steps are done.
+Copy-paste each field. Replace `[VIDEO_LINK]`, `[X_THREAD_LINK]` after those steps are done. (Contract deployed 2026-12-12.)
 
 ---
 
@@ -44,9 +44,9 @@ https://github.com/wenwijaya/sealed-moves
 
 **Sepolia contract address**
 ```
-[CONTRACT]
+0x48F45618addA64199a3d1017ea464f25899A07cD
 ```
-(See DEPLOYMENT.md in the repo for deployment status. Deploy is one command once the throwaway deployer is funded from a faucet.)
+(Deployed 2026-12-12, tx 0x811bae3cbf06a6803b5ec4b0f0713e849a136e52990efc94edf1f46158529047. Smoke-tested end-to-end on Sepolia: vs-House round played, result publicly decrypted, settled on-chain. See DEPLOYMENT.md.)
 
 **Pitch video URL (3 min, real person)**
 ```

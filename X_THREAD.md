@@ -1,6 +1,6 @@
 # 🧵 X Thread — Sealed Moves (copy-paste, tiap post < 280 karakter)
 
-Ganti `[VIDEO_LINK]` dan `[CONTRACT]` sebelum posting. Posting berurutan sebagai thread (reply ke post sebelumnya).
+Ganti `[VIDEO_LINK]` sebelum posting (kontrak sudah terisi). Posting berurutan sebagai thread (reply ke post sebelumnya).
 Tag @zama_fhe kalau handle-nya benar saat posting (cek dulu di X).
 
 ---
@@ -48,7 +48,7 @@ Settlement verifies a KMS proof on-chain, so wins can't be faked. 🧾
 Try it 👇
 🎮 Demo: https://wenwijaya.github.io/sealed-moves/
 💻 Code: https://github.com/wenwijaya/sealed-moves
-📜 Sepolia contract: [CONTRACT]
+📜 Sepolia contract: 0x48F45618addA64199a3d1017ea464f25899A07cD
 🎬 3-min pitch: [VIDEO_LINK]
 ```
 

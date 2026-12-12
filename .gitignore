@@ -1,0 +1,9 @@
+.throwaway-key
+node_modules/
+fhevm-hardhat/artifacts/
+fhevm-hardhat/cache/
+fhevm-hardhat/types/
+fhevm-hardhat/fhevmTemp/
+fhevm-hardhat/deployments/
+fhevm-hardhat/coverage/
+.env
